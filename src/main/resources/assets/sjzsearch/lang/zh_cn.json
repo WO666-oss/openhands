@@ -1,7 +1,0 @@
-{
-  "sjzsearch.rarity_ready": "SJZ Search：稀有度核心扫描完成，已索引 %s 条稀有度数据。",
-  "sjzsearch.info": "SJZ Search | 稀有度核心：%s | 就绪：%s | 条目：%s | 物品：%s | 稀有度1扫描：%sms | 稀有度7扫描：%sms",
-  "sjzsearch.reloaded": "SJZ Search 缓存已重载。",
-  "sjzsearch.exported": "SJZ Search 已导出物品占格数据到 %s",
-  "sjzsearch.export_failed": "SJZ Search 导出失败：%s"
-}
