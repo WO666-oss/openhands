@@ -1,0 +1,7 @@
+{
+  "sjzsearch.rarity_ready": "SJZ Search: RarityCore scan complete, indexed %s rarity entries.",
+  "sjzsearch.info": "SJZ Search | RarityCore: %s | ready: %s | entries: %s | items: %s | scan rarity 1: %sms | scan rarity 7: %sms",
+  "sjzsearch.reloaded": "SJZ Search caches reloaded.",
+  "sjzsearch.exported": "SJZ Search exported footprints to %s",
+  "sjzsearch.export_failed": "SJZ Search export failed: %s"
+}
